@@ -1,5 +1,18 @@
 # TokenFlex
 
+[View project on my website →](https://jacoballen.ca/en/projects/tokenflex/)
+
+<a href="https://jacoballen.ca/en/projects/tokenflex/"><img src="https://jacoballen.ca/assets/projects/tokenflex/overview-demo.jpg" alt="TokenFlex dashboard with fictional Codex statistics" width="900"></a>
+
+*Demonstration with entirely fictional data.*
+
+<details>
+<summary>More screenshots</summary>
+
+<a href="https://jacoballen.ca/en/projects/tokenflex/"><img src="https://jacoballen.ca/assets/projects/tokenflex/cost-demo.jpg" alt="Estimated API-equivalent cost and subscription comparison in TokenFlex" width="900"></a>
+
+</details>
+
 Tableau de bord local en français pour l’activité Codex et son équivalent API estimé. Python 3.9+ et CodexBar CLI sont requis ; aucune dépendance Python externe.
 
 ```sh
