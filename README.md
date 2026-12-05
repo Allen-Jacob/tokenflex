@@ -1,5 +1,13 @@
 # TokenFlex
 
+## Télécharger la version prête à utiliser
+
+**[Télécharger TokenFlex (.zip)](https://github.com/Allen-Jacob/tokenflex/releases/latest/download/TokenFlex-macOS.zip)** · [Notes de version](https://github.com/Allen-Jacob/tokenflex/releases/tag/v0.1.0)
+
+Installe séparément Python 3.9 ou plus et CodexBar CLI. Décompresse le ZIP puis double-clique sur `Lancer.command`, ou lance `sh Lancer.command` depuis Terminal dans le dossier. Le tableau de bord reste local; Ctrl+C arrête le serveur. Aucune donnée personnelle ni copie de CodexBar n’est incluse.
+
+Le fichier `SHA256SUMS.txt` de la release permet de vérifier le téléchargement avec `shasum -a 256 -c SHA256SUMS.txt`. Les archives « Source code » de GitHub restent disponibles pour le développement.
+
 [View project on my website →](https://jacoballen.ca/en/projects/tokenflex/)
 
 <a href="https://jacoballen.ca/en/projects/tokenflex/"><img src="https://jacoballen.ca/assets/projects/tokenflex/overview-demo.jpg" alt="TokenFlex dashboard with fictional Codex statistics" width="900"></a>
